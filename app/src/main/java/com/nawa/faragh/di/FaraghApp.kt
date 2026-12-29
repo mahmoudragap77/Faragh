@@ -1,4 +1,4 @@
-package com.example.faragh.di
+package com.nawa.faragh.di
 
 import android.app.Application
 import dagger.hilt.android.HiltAndroidApp

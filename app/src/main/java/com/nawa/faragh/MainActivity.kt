@@ -1,4 +1,4 @@
-package com.example.faragh
+package com.nawa.faragh
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -10,8 +10,7 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.tooling.preview.Preview
-import com.example.faragh.ui.theme.FaraghTheme
+import com.nawa.faragh.ui.theme.FaraghTheme
 import dagger.hilt.android.AndroidEntryPoint
 
 
@@ -23,11 +22,21 @@ class MainActivity : ComponentActivity() {
         setContent {
             FaraghTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-
+                    Greating(modifier = Modifier.padding(innerPadding))
                 }
             }
         }
     }
+
+}
+
+@Composable
+fun Greating(
+    modifier: Modifier
+) {
+    Text(
+        text = "fdfd"
+    )
 }
 
 

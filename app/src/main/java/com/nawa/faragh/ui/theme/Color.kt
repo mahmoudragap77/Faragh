@@ -1,4 +1,4 @@
-package com.example.faragh.ui.theme
+package com.nawa.faragh.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

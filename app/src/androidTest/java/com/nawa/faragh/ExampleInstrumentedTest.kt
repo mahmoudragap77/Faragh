@@ -1,4 +1,4 @@
-package com.example.faragh
+package com.nawa.faragh
 
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4
