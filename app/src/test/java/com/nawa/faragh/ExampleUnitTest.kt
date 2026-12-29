@@ -1,4 +1,4 @@
-package com.example.faragh
+package com.nawa.faragh
 
 import org.junit.Test
 

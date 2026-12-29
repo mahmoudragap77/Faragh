@@ -3,7 +3,6 @@ plugins {
     alias(libs.plugins.kotlin.compose)
     alias(libs.plugins.ksp)
     alias(libs.plugins.hilt)
-    kotlin("plugin.serialization") version "2.0.21"
 }
 
 android {
@@ -70,7 +69,6 @@ dependencies {
     implementation(libs.androidx.navigation.compose)
 
     //kotlinx serialization
-    implementation(libs.kotlinx.serialization.json)
 
     //app module depends on domain module
     implementation(project(":domain"))
