@@ -14,6 +14,7 @@ val FaraghFontFamily = FontFamily(
     Font(R.font.ibm_plex_sans_arabic_semibold, FontWeight.SemiBold),
     Font(R.font.ibm_plex_sans_arabic_bold, FontWeight.Bold)
 )
+
 val FaraghTypography = Typography(
     displaySmall = TextStyle(
         fontFamily = FaraghFontFamily,

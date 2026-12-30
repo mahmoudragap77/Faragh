@@ -11,10 +11,10 @@ val FaraghBeige = Color(0xFFC8AE95)
 val FaraghWhite = Color(0xFFFFFFFF)
 val FaraghError = Color(0xFFBA1A1A)
 
-// ليلي
-val FaraghDarkBg = Color(0xFF1C1917)
-val FaraghDarkSurface = Color(0xFF292524)
-val FaraghDarkSurfaceVariant = Color(0xFF36302C)
-val FaraghTerracottaLight = Color(0xFFC98A63)
-val FaraghDarkOutline = Color(0xFF4A423C)
-val FaraghDarkError = Color(0xFFF2B8B5)
+// نفس الألوان لنسخة الليلي
+val FaraghBackgroundDark = Color(0xFF1C1917)
+val FaraghSurfaceDark = Color(0xFF292524)
+val FaraghSurfaceVariantDark = Color(0xFF36302C)
+val FaraghTerracottaLightDark = Color(0xFFC98A63)
+val FaraghOutlineDark = Color(0xFF4A423C)
+val FaraghErrorDark = Color(0xFFF2B8B5)

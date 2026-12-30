@@ -23,18 +23,18 @@ private val LightColors = lightColorScheme(
 )
 
 private val DarkColors = darkColorScheme(
-    primary = FaraghTerracottaLight,
+    primary = FaraghTerracottaLightDark,
     onPrimary = FaraghBlack,
     secondary = FaraghBeige,
     onSecondary = FaraghBlack,
-    background = FaraghDarkBg,
+    background = FaraghBackgroundDark,
     onBackground = FaraghIvory,
-    surface = FaraghDarkSurface,
+    surface = FaraghSurfaceDark,
     onSurface = FaraghIvory,
-    surfaceVariant = FaraghDarkSurfaceVariant,
+    surfaceVariant = FaraghSurfaceVariantDark,
     onSurfaceVariant = FaraghBeige,
-    outline = FaraghDarkOutline,
-    error = FaraghDarkError,
+    outline = FaraghOutlineDark,
+    error = FaraghErrorDark,
     onError = FaraghBlack
 )
 
