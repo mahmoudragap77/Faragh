@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">فراغ</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_explore">استكشاف</string>
+    <string name="nav_cart">السلة</string>
+    <string name="nav_library">مكتبتي</string>
+    <string name="nav_profile">حسابي</string>
+    <string name="search">بحث</string>
+    <string name="notifications">الإشعارات</string>
 </resources>
