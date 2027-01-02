@@ -7,5 +7,9 @@
     <string name="nav_profile">Profile</string>
     <string name="search">Search</string>
     <string name="notifications">Notifications</string>
+    <string name="retry">Retry</string>
+    <string name="empty_title">Nothing here yet</string>
+    <string name="error_title">Something went wrong</string>
+    <string name="loading">Loading</string>
 
 </resources>

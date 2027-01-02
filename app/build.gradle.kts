@@ -60,7 +60,7 @@ dependencies {
 
     //datastore
     implementation(libs.androidx.datastore.preferences)
-   // coil
+    // coil
     implementation(libs.coil.compose)
     implementation(libs.coil.network.okhttp)
 
@@ -79,4 +79,10 @@ dependencies {
     implementation(libs.androidx.lifecycle.viewmodel.navigation3)
     implementation(libs.kotlinx.serialization.core)
     implementation(libs.androidx.core.splashscreen)
+
+    //testing
+    testImplementation(libs.truth)
+    testImplementation(libs.mockk)
+    testImplementation(libs.kotlinx.coroutines.test)
+    testImplementation(libs.turbine)
 }

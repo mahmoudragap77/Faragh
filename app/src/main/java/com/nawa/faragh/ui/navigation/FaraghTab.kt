@@ -13,11 +13,20 @@ import androidx.navigation3.runtime.NavKey
 import com.nawa.faragh.R
 import kotlinx.serialization.Serializable
 
-@Serializable data object HomeKey : NavKey
-@Serializable data object ExploreKey : NavKey
-@Serializable data object CartKey : NavKey
-@Serializable data object LibraryKey : NavKey
-@Serializable data object ProfileKey : NavKey
+@Serializable
+data object HomeKey : NavKey
+
+@Serializable
+data object ExploreKey : NavKey
+
+@Serializable
+data object CartKey : NavKey
+
+@Serializable
+data object LibraryKey : NavKey
+
+@Serializable
+data object ProfileKey : NavKey
 
 data class FaraghTab(
     val key: NavKey,

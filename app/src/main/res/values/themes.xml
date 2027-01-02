@@ -2,6 +2,7 @@
 <resources>
 
     <style name="Theme.Faragh" parent="android:Theme.Material.Light.NoActionBar" />
+
     <style name="Theme.Faragh.Starting" parent="Theme.SplashScreen">
         <item name="windowSplashScreenBackground">#FBF6F2</item>
         <item name="windowSplashScreenAnimatedIcon">@drawable/faragh_splash_symbol</item>
